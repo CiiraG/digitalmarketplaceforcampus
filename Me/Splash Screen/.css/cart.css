@@ -1,0 +1,10 @@
+#cart
+{
+    position:absolute;
+    width:140px;
+    height:100px;
+    left:50%;
+    bottom:235px;
+    transform:translateX(-50%);
+    z-index:5;
+}
