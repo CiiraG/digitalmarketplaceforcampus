@@ -1,0 +1,299 @@
+/* ==========================
+   GLOBAL STYLES
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#05070d;
+    color:white;
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+
+/* ==========================
+   MAIN LAYOUT
+========================== */
+
+.container{
+    display:flex;
+    min-height:100vh;
+}
+
+
+/* ==========================
+   SIDEBAR
+========================== */
+
+.sidebar{
+    width:90px;
+    background:rgba(10,10,20,0.95);
+    border-right:1px solid rgba(255,255,255,0.08);
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    padding-top:25px;
+}
+
+
+.logo{
+    width:50px;
+    height:50px;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin-bottom:50px;
+
+    background:linear-gradient(
+        135deg,
+        #00e5ff,
+        #b517ff
+    );
+
+    box-shadow:
+        0 0 15px #00e5ff,
+        0 0 30px #b517ff;
+}
+
+.logo h2{
+    font-size:22px;
+}
+
+
+.sidebar nav{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+
+.sidebar nav a{
+    width:50px;
+    height:50px;
+
+    border-radius:15px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:#8a8a8a;
+    text-decoration:none;
+
+    transition:0.3s;
+}
+
+
+.sidebar nav a i{
+    font-size:22px;
+}
+
+
+.sidebar nav a:hover,
+.sidebar nav a.active{
+
+    color:#00e5ff;
+
+    background:rgba(0,229,255,0.1);
+
+    box-shadow:
+        0 0 12px rgba(0,229,255,0.4);
+}
+
+
+/* ==========================
+   MAIN CONTENT
+========================== */
+
+.main-content{
+    flex:1;
+    padding:35px 45px;
+}
+
+
+/* ==========================
+   HEADER
+========================== */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+}
+
+
+.welcome p{
+    color:#d8d8d8;
+    margin-bottom:10px;
+}
+
+
+.welcome h1{
+    font-size:52px;
+    line-height:1.1;
+    font-weight:700;
+}
+
+
+.header-icons{
+    display:flex;
+    gap:20px;
+    align-items:center;
+}
+
+
+.notification{
+    position:relative;
+    cursor:pointer;
+}
+
+
+.notification i{
+    font-size:25px;
+    color:white;
+}
+
+
+.badge{
+    position:absolute;
+    top:-7px;
+    right:-8px;
+
+    width:18px;
+    height:18px;
+
+    border-radius:50%;
+
+    background:#ff2ebd;
+
+    font-size:10px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+
+.profile img{
+    width:55px;
+    height:55px;
+
+    border-radius:50%;
+    object-fit:cover;
+
+    border:2px solid #00e5ff;
+
+    box-shadow:
+        0 0 10px #00e5ff,
+        0 0 20px #b517ff;
+}
+
+
+/* ==========================
+   SEARCH BAR
+========================== */
+
+.search-section{
+    margin-top:35px;
+}
+
+
+.search-box{
+    height:75px;
+
+    border-radius:22px;
+
+    display:flex;
+    align-items:center;
+
+    padding-left:25px;
+
+    background:rgba(255,255,255,0.03);
+
+    border:2px solid rgba(0,229,255,0.6);
+
+    box-shadow:
+        0 0 12px #00e5ff,
+        0 0 30px rgba(0,229,255,0.4),
+        0 0 50px rgba(181,23,255,0.2);
+}
+
+
+.search-box i{
+    color:#00e5ff;
+    font-size:20px;
+}
+
+
+.search-box input{
+    flex:1;
+
+    background:none;
+    border:none;
+    outline:none;
+
+    color:white;
+
+    padding-left:15px;
+    font-size:18px;
+}
+
+
+.search-box input::placeholder{
+    color:#8b8b8b;
+}
+
+
+.search-box button{
+    width:90px;
+    height:100%;
+
+    border:none;
+    cursor:pointer;
+
+    background:transparent;
+
+    border-left:1px solid rgba(255,255,255,0.1);
+
+    color:#00e5ff;
+
+    font-size:22px;
+}
+
+
+/* ==========================
+   SECTION TITLES
+========================== */
+
+.section-title{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-top:35px;
+    margin-bottom:20px;
+}
+
+
+.section-title h2{
+    font-size:28px;
+}
+
+
+.section-title a{
+    text-decoration:none;
+    color:#00e5ff;
+    font-weight:600;
+}
