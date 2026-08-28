@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Vendor Profile | 11 Marketplace</title>
+    <link rel="stylesheet" href="../../responsive.css">
+    <link rel="stylesheet" href="vendor_onboarding.css">
+   <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <!-- Google Font -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+
+</head>
+
+<body>
+
+    <!-- ===MARKETPLACE HEADER=== -->
+    
+    <header class="top-header">
+
+        <!-- LOGO -->
+        <div class="onboarding-logo">
+            <img src="../../logo.jpg"
+                 alt="Digital Marketplace">
+        </div>
+
+        <!-- HEADER ACTIONS -->
+        <div class="onboarding-actions">
+
+            <!-- NOTIFICATIONS -->
+            <button class="notification" aria-label="Notifications">
+                <i class="fa-regular fa-bell"></i>
+                <span class="badge">1</span>
+            </button>
+
+            <!-- PROFILE -->
+            <button class="profile" aria-label="Profile">
+                <img src="../../avatar.avif"
+                     alt="Profile">
+            </button>
+
+        </div>
+
+</header>
+
+    <div class="background-blobs">
+        <div class="blob blob-one"></div>
+        <div class="blob blob-two"></div>
+    </div>
+
+    <main class="onboarding-container">
+
+        <!-- Header -->
+        <div class="onboarding-header">
+            <h1>Complete Your Vendor Profile</h1>
+            <p>
+                You're almost there! Complete your business profile to make your
+                business visible to customers.
+            </p>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+
+            <div class="progress-steps">
+                <span class="active">Business</span>
+                <span>Location</span>
+                <span>Contact</span>
+                <span>Images</span>
+                <span>Hours</span>
+                <span>Review</span>
+            </div>
+        </div>
+
+        <!-- FORM -->
+        <form id="vendorForm">
+
+            <!-- STEP 1 -->
+            <section class="form-step active">
+                <h2>Business Information</h2>
+                <div class="input-group">
+                    <label>Business Name *</label>
+                    <input type="text"
+                        placeholder="e.g. Luxe Hair Studio"
+                        required>
+                </div>
+
+                <div class="input-group">
+                    <label>Business Category *</label>
+                    <select required>
+                        <option value="">Select Category</option>
+                        <option>Hair & Beauty</option>
+                        <option>Laundry</option>
+                        <option>Tailoring</option>
+                        <option>Food Services</option>
+                        <option>Photography</option>
+                        <option>Electronics</option>
+                        <option>Cleaning</option>
+                        <option>Repairs</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Business Description *</label>
+                    <textarea rows="5"
+                        placeholder="Describe your business..."
+                        required></textarea>
+                </div>
+
+                <button type="button" class="next-btn">
+                    Continue
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </section>
+
+            <!-- STEP 2 -->
+            <section class="form-step">
+                <h2>Business Location</h2>
+                <div class="input-group">
+                    <label>County *</label>
+                    <input type="text"
+                        placeholder="Nakuru"
+                        required>
+                </div>
+
+                <div class="input-group">
+                    <label>Town *</label>
+                    <input type="text"
+                        placeholder="Nakuru Town"
+                        required>
+                </div>
+
+                <div class="input-group">
+                    <label>Estate / Area *</label>
+                    <input type="text"
+                        placeholder="Kabarak"
+                        required>
+                </div>
+
+                <div class="input-group">
+                    <label>Nearby Landmark</label>
+                    <input type="text"
+                        placeholder="Opposite ABC Supermarket">
+                </div>
+
+                <div class="button-group">
+                    <button type="button" class="back-btn">
+                        Back
+                    </button>
+
+                    <button type="button" class="next-btn">
+                        Continue
+                    </button>
+                </div>
+            </section>
+
+            <!-- STEP 3 -->
+            <section class="form-step">
+                <h2>Business Contact</h2>
+                <div class="input-group">
+                    <label>Business Phone *</label>
+                    <input type="tel" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Business Email *</label>
+                    <input type="email" required>
+                </div>
+
+                <div class="input-group">
+                    <label>WhatsApp</label>
+                    <input type="tel">
+                </div>
+
+                <div class="input-group">
+                    <label>Instagram</label>
+                    <input type="text">
+                </div>
+
+                <div class="input-group">
+                    <label>Facebook</label>
+                    <input type="text">
+                </div>
+
+                <div class="input-group">
+                    <label>Website</label>
+                    <input type="url">
+                </div>
+
+                <div class="button-group">
+                    <button type="button" class="back-btn">
+                        Back
+                    </button>
+
+                    <button type="button" class="next-btn">
+                        Continue
+                    </button>
+                </div>
+            </section>
+
+            <!-- STEP 4 -->
+            <section class="form-step">
+                <h2>Business Images</h2>
+                <div class="upload-box">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <p>Upload Business Logo</p>
+                    <input type="file">
+                </div>
+
+                <div class="upload-box">
+                    <i class="fa-solid fa-image"></i>
+                    <p>Upload Cover Photo</p>
+                    <input type="file">
+                </div>
+
+                <div class="upload-box">
+                    <i class="fa-solid fa-images"></i>
+                    <p>Upload Portfolio Images</p>
+                    <input type="file" multiple>
+                </div>
+
+                <div class="button-group">
+                    <button type="button" class="back-btn">
+                        Back
+                    </button>
+
+                    <button type="button" class="next-btn">
+                        Continue
+                    </button>
+                </div>
+            </section>
+
+            <!-- STEP 5 -->
+            <section class="form-step">
+                <h2>Business Hours</h2>
+                <div class="hours-grid">
+                    <div>Monday</div><input type="time"><input type="time">
+                    <div>Tuesday</div><input type="time"><input type="time">
+                    <div>Wednesday</div><input type="time"><input type="time">
+                    <div>Thursday</div><input type="time"><input type="time">
+                    <div>Friday</div><input type="time"><input type="time">
+                    <div>Saturday</div><input type="time"><input type="time">
+                    <div>Sunday</div><input type="time"><input type="time">
+                </div>
+
+                <div class="button-group">
+                    <button type="button" class="back-btn">
+                        Back
+                    </button>
+
+                    <button type="button" class="next-btn">
+                        Continue
+                    </button>
+                </div>
+            </section>
+
+            <!-- STEP 6 -->
+            <section class="form-step">
+                <h2>Review & Publish</h2>
+                <div class="review-card">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <h3>Everything looks good!</h3>
+                    <p>
+                        Review your information.
+                        Click <strong>Publish Business</strong>
+                        to make your business visible on
+                        11 Marketplace.
+                    </p>
+                </div>
+
+                <div class="button-group">
+                    <button type="button" class="back-btn">
+                        Back
+                    </button>
+
+                    <button type="submit" class="publish-btn">
+                        Publish Business
+                    </button>
+                </div>
+            </section>
+        </form>
+    </main>
+
+    <script src="vendor_onboarding.js"></script>
+
+    <!-- SUCCESS MODAL -->
+
+<div id="successModal" class="success-modal">
+    <div class="success-card">
+        <div class="success-icon">
+            <i class="fa-solid fa-circle-check"></i>
+        </div>
+
+        <h2>Business Published!</h2>
+
+        <p>
+            Congratulations! Your business profile is now live
+            and customers can start discovering your services.
+        </p>
+
+        <button id="dashboardBtn">
+            Go to Dashboard
+        </button>
+    </div>
+</div>
+</body>
+</html>

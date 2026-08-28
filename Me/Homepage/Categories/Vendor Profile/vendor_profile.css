@@ -1,0 +1,455 @@
+/*===VENDOR PROFILE===*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+
+    background:#05070d;
+
+    color:#fff;
+
+    overflow-x:hidden;
+
+}
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+.profile-container{
+
+    width:100%;
+
+    min-height:100vh;
+
+}
+
+/*===HERO===*/
+
+.hero
+{
+    position:relative;
+    height:480px;
+    overflow:hidden;
+}
+
+.cover-image
+{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.hero:hover .cover-image{
+
+    transform:scale(1.05);
+
+}
+
+.hero-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+        rgba(5,7,13,.2),
+        rgba(5,7,13,.85)
+    );
+
+}
+
+.hero-content{
+
+    position:absolute;
+
+    left:70px;
+
+    bottom:50px;
+
+    display:flex;
+
+    align-items:flex-end;
+
+    gap:35px;
+
+}
+
+/*=================================================
+                PROFILE PHOTO
+==================================================*/
+
+.profile-picture{
+
+    width:170px;
+
+    height:170px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:5px solid #00e5ff;
+
+    box-shadow:
+        0 0 20px rgba(0,229,255,.45),
+        0 0 40px rgba(181,23,255,.25);
+
+    transition:.35s;
+
+}
+
+.profile-picture:hover{
+
+    transform:scale(1.05);
+
+}
+
+/*=================================================
+              BUSINESS DETAILS
+==================================================*/
+
+.vendor-details h1{
+
+    font-size:42px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.verified{
+
+    color:#00e5ff;
+
+    font-size:24px;
+
+    text-shadow:
+        0 0 15px rgba(0,229,255,.6);
+
+}
+
+.category-pill{
+
+    display:inline-block;
+
+    margin-top:18px;
+
+    padding:10px 20px;
+
+    border-radius:40px;
+
+    background:rgba(181,23,255,.18);
+
+    border:1px solid rgba(181,23,255,.5);
+
+    color:#ff7de4;
+
+    font-size:15px;
+
+}
+
+/*=================================================
+                  STATS
+==================================================*/
+
+.hero-stats{
+
+    display:flex;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+    margin-top:25px;
+
+}
+
+.stat-pill,
+.status-pill,
+.location-pill{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:12px 20px;
+
+    border-radius:40px;
+
+    backdrop-filter:blur(15px);
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.3s;
+
+}
+
+.stat-pill:hover,
+.status-pill:hover,
+.location-pill:hover{
+
+    transform:translateY(-3px);
+
+    border-color:#00e5ff;
+
+    box-shadow:
+        0 0 18px rgba(0,229,255,.25);
+
+}
+
+.stat-pill i{
+
+    color:#FFD700;
+
+}
+
+.location-pill{
+
+    margin-top:20px;
+
+    display:inline-flex;
+
+}
+
+.location-pill i{
+
+    color:#00e5ff;
+
+}
+
+.dot{
+
+    width:10px;
+
+    height:10px;
+
+    border-radius:50%;
+
+    background:#2dff6a;
+
+    box-shadow:
+        0 0 12px #2dff6a;
+
+}
+
+/*=================================================
+            STICKY NAVIGATION
+==================================================*/
+
+.profile-nav{
+
+    position:sticky;
+
+    top:0;
+
+    z-index:999;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:40px;
+
+    padding:22px;
+
+    background:rgba(10,10,18,.85);
+
+    backdrop-filter:blur(20px);
+
+    border-bottom:1px solid rgba(255,255,255,.05);
+
+}
+
+.profile-nav a{
+
+    position:relative;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+.profile-nav a:hover{
+
+    color:#00e5ff;
+
+}
+
+.profile-nav a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:#00e5ff;
+
+    transition:.3s;
+
+}
+
+.profile-nav a:hover::after{
+
+    width:100%;
+
+}
+
+/*=================================================
+                GENERAL SECTIONS
+==================================================*/
+
+.section{
+
+    width:90%;
+
+    margin:70px auto;
+
+}
+
+.section h2{
+
+    font-size:34px;
+
+    margin-bottom:25px;
+
+    color:#00e5ff;
+
+}
+
+.section p{
+
+    line-height:1.8;
+
+    color:#d8d8d8;
+
+}
+
+/*=================================================
+                HIGHLIGHTS
+==================================================*/
+
+.highlights-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.highlight-card{
+
+    padding:35px;
+
+    text-align:center;
+
+    border-radius:22px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.05);
+
+    backdrop-filter:blur(18px);
+
+    transition:.35s;
+
+}
+
+.highlight-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+        0 0 20px rgba(181,23,255,.18),
+        0 0 35px rgba(0,229,255,.15);
+
+}
+
+.highlight-card h3{
+
+    margin:18px 0 10px;
+
+    color:white;
+
+}
+
+.highlight-card p{
+
+    color:#a7a7a7;
+
+}
+
+.profile-nav a.active-tab{
+
+    color:#00e5ff;
+
+    font-weight:600;
+
+}
+
+.profile-nav a.active-tab::after{
+
+    width:100%;
+
+}
+
+.lightbox{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.9);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+
+    cursor:pointer;
+
+}
+
+.lightbox img{
+
+    max-width:90%;
+
+    max-height:90%;
+
+    border-radius:20px;
+
+    box-shadow:
+        0 0 25px rgba(0,229,255,.35);
+
+}

@@ -1,0 +1,506 @@
+/*=========================================
+            ACCOUNT TYPE PAGE
+=========================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body
+{
+    background:#05070d;
+    color:#fff;
+    min-height:100vh;
+    overflow-x:hidden;
+    overflow-y:auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+/*=========================================
+            BACKGROUND BLOBS
+=========================================*/
+
+.background-blobs{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:hidden;
+
+    z-index:-1;
+
+}
+
+.blob{
+
+    position:absolute;
+
+    width:380px;
+
+    height:380px;
+
+    border-radius:50%;
+
+    filter:blur(90px);
+
+    opacity:.28;
+
+    animation:floatBlob 8s ease-in-out infinite;
+
+}
+
+.blob-one{
+
+    background:#00e5ff;
+
+    top:-120px;
+
+    left:-120px;
+
+}
+
+.blob-two{
+
+    background:#b517ff;
+
+    bottom:-150px;
+
+    right:-120px;
+
+    animation-delay:2s;
+
+}
+
+@keyframes floatBlob{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(35px);
+
+    }
+
+}
+
+/*=========================================
+            MAIN CONTAINER
+=========================================*/
+
+.account-wrapper
+{
+    width:min(1180px,92%);
+    min-height:100vh;
+    text-align:center;
+    animation:fadeIn .8s ease;
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*=========================================
+                HEADER
+=========================================*/
+
+.header-icons
+{
+    display:flex;
+    gap:20px;
+    align-items:center;
+}
+
+.notification
+{
+    position:relative;
+    cursor:pointer;
+}
+
+.notification i
+{
+    font-size:25px;
+    color:white;
+}
+
+.badge
+{
+    position:absolute;
+    top:-7px;
+    right:-8px;
+    width:18px;
+    height:18px;
+    border-radius:50%;
+    background:#ff2ebd;
+    font-size:10px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.profile img
+{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    object-fit:cover;
+    border:2px solid #00e5ff;
+    box-shadow:
+        0 0 10px #00e5ff,
+        0 0 20px #b517ff;
+    transition:.3s;
+}
+
+.profile img:hover
+{
+    transform:scale(1.05);
+}
+
+.intro-header{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:20px;
+}
+
+.logo{
+    width:75px;
+    height:75px;
+    object-fit:cover;
+}
+
+.intro p{
+    margin-top:18px;
+    color:#b8b8b8;
+}
+
+.intro h1
+{
+    font-size:48px;
+    font-weight:700;
+    margin-top:40px;
+}
+
+.intro h1 span
+{
+    color:#00e5ff;
+}
+
+/*=========================================
+            ACCOUNT CARDS
+=========================================*/
+
+.account-options{
+
+    margin-top:60px;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:40px;
+
+}
+
+.account-card{
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:28px;
+
+    padding:45px;
+
+    cursor:pointer;
+
+    transition:.35s ease;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.account-card:nth-child(2){
+
+    animation-delay:.15s;
+
+}
+
+.account-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+
+        135deg,
+
+        rgba(0,229,255,.05),
+
+        rgba(181,23,255,.05)
+
+    );
+
+    opacity:0;
+
+    transition:.35s;
+
+}
+
+.account-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#00e5ff;
+
+    box-shadow:
+        0 0 25px rgba(0,229,255,.25),
+        0 0 40px rgba(181,23,255,.18);
+
+}
+
+.account-card:hover::before{
+
+    opacity:1;
+
+}
+
+.account-card.active{
+
+    border:2px solid #00e5ff;
+
+    box-shadow:
+
+        0 0 35px rgba(0,229,255,.35),
+
+        0 0 60px rgba(181,23,255,.25);
+
+}
+
+/*=========================================
+                ICON
+=========================================*/
+
+.card-icon{
+
+    width:95px;
+
+    height:95px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(
+
+        135deg,
+
+        #00e5ff,
+
+        #b517ff
+
+    );
+
+    font-size:40px;
+
+    margin-bottom:28px;
+
+    transition:.35s;
+
+}
+
+.account-card:hover .card-icon{
+
+    transform:scale(1.1) rotate(8deg);
+
+}
+
+/*=========================================
+                TEXT
+=========================================*/
+
+.account-card h2{
+
+    font-size:30px;
+
+    margin-bottom:18px;
+
+}
+
+.account-card p{
+
+    color:#c8c8c8;
+
+    line-height:1.8;
+
+    margin-bottom:28px;
+
+}
+
+.account-card ul{
+
+    list-style:none;
+
+    text-align:left;
+
+    margin-bottom:35px;
+
+}
+
+.account-card li{
+
+    margin:16px 0;
+
+    color:#e2e2e2;
+
+}
+
+.account-card li i{
+
+    color:#00e5ff;
+
+    margin-right:12px;
+
+}
+
+/*=========================================
+            CONTINUE BUTTON
+=========================================*/
+
+.continue-btn
+{
+    width:100%;
+    padding:16px;
+    margin-top:30px;
+    border:none;
+    border-radius:18px;
+    background:linear-gradient(90deg,#00d4ff,#b517ff);
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.35s;
+}
+
+.continue-btn i{
+
+    margin-left:10px;
+
+    transition:.35s;
+
+}
+
+.continue-btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.continue-btn:hover i{
+
+    transform:translateX(8px);
+
+}
+
+/*=========================================
+                FOOTER
+=========================================*/
+
+.bottom-text{
+
+    margin-top:50px;
+
+}
+
+.bottom-text p{
+
+    color:#bdbdbd;
+
+}
+
+.bottom-text a{
+
+    color:#00e5ff;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+}
+
+.bottom-text a:hover{
+
+    color:#ff4fa3;
+
+}
+
+/*=========================================
+            RESPONSIVE
+=========================================*/
+
+@media(max-width:900px){
+
+    body{
+
+        overflow:auto;
+
+    }
+
+    .account-options{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .intro h1{
+
+        font-size:38px;
+
+    }
+
+    .account-card{
+
+        padding:35px;
+
+    }
+
+}
