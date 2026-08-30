@@ -1,0 +1,24 @@
+.service{
+
+    position:absolute;
+
+    width:55px;
+    height:55px;
+
+    left:50%;
+    bottom:250px;
+
+    transform:translate(-50%,0) scale(0);
+
+    opacity:0;
+
+    z-index:4;
+
+    transition:
+        left .6s ease,
+        top .6s ease,
+        bottom .6s ease,
+        transform .6s ease,
+        opacity .4s ease;
+
+}

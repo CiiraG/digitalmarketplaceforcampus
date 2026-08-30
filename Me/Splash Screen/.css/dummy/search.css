@@ -1,0 +1,15 @@
+#search{
+
+    position:absolute;
+
+    width:80px;
+
+    left:50%;
+
+    top:160px;
+
+    transform:translateX(-50%);
+
+    opacity:0;
+
+}

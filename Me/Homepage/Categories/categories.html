@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories | Digital Marketplace</title>
+    <link rel="stylesheet" href="../responsive.css">
+    <link rel="stylesheet" href="categories.css">
+    <link rel="stylesheet" href="../homepage.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <!--===SIDEBAR===-->
+        <aside class="sidebar">
+            <div class="logo">
+                <img src="../logo.jpg" alt="Digital Marketplace Logo">
+            </div>
+
+        <nav>
+
+            <ul class="nav-links">
+                <li class="nav-item">
+                    <a href="../homepage.html">
+                        <i class="fa-solid fa-house"></i>
+                        <span class="nav-tooltip">
+                            Home
+                        </span>
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="Categories/categories.html">
+                        <i class="fa-solid fa-table-cells-large"></i>
+                        <span class="nav-tooltip">
+                            Categories
+                        </span>
+                    </a>
+                </li>
+
+                <li class="nav-item profile-menu">
+                    <a href="#">
+                        <i class="fa-solid fa-user"></i>
+                        <span class="nav-tooltip">
+                            Profile
+                        </span>
+                    </a>
+
+                    <div class="dropdown">
+                        <a href="profile.html">
+                            <i class="fa-solid fa-user"></i>
+                            My Profile
+                        </a>
+
+                        <a href="favourites.html">
+                            <i class="fa-solid fa-heart"></i>
+                            My Favourites
+                        </a>
+
+                        <a href="recent.html">
+                            <i class="fa-solid fa-clock-rotate-left"></i>
+                            Recently Viewed
+                        </a>
+
+                        <a href="settings.html">
+                            <i class="fa-solid fa-gear"></i>
+                            Settings
+                        </a>
+
+                        <a href="logout.html">
+                            <i class="fa-solid fa-right-from-bracket"></i>
+                            Log Out
+                        </a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+        </aside>
+
+    <!-- MAIN -->
+
+    <main class="main-content">
+        <header>
+
+    <div class="header">
+
+        <h1>Categories</h1>
+
+        <p>Find trusted service providers near you.</p>
+
+    </div>
+
+    <div class="header-icons">
+        <div class="notification">
+            <i class="fa-regular fa-bell"></i>
+            <span class="badge">1</span>
+
+        </div>
+
+        <div class="profile">
+            <img src="../avatar.avif"
+                 alt="Profile">
+        </div>
+
+    </div>
+
+</header>
+
+    <!-- SEARCH -->
+
+    <section class="search-section">
+        <div class="search-box">
+            <i class="fa-solid fa-search"></i>
+            <input type="text"placeholder="Search providers...">
+        </div>
+    </section>
+
+    <!-- FILTERS -->
+
+    <section class="filters">
+        <button class="active-filter">All</button>
+        <button>Hair</button>
+        <button>Laundry</button>
+        <button>Food</button>
+        <button>Tailoring</button>
+        <button>Nails</button>
+        <button>Delivery</button>   
+        <button>Tutors</button>
+    </section>
+
+    <!-- VENDORS -->
+
+    <section class="vendor-grid">
+
+            <!-- Card 1 - Salon Card -->
+
+        <div class="vendor-card" data-category="hair">
+
+            <!-- Banner -->
+
+            <div class="banner">
+
+                <img src="assets/salon_image.jpeg" alt="Hair Banner">
+
+                    <div class="status">
+                        <span class="dot"></span>
+                            Open Now
+                    </div>
+
+                <button class="favorite-btn">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+
+            </div>
+
+            <!-- Profile Image -->
+
+            <div class="profile-image">
+                <img src="assets/salon_image.jpeg" alt="Vendor Logo">
+            </div>
+
+            <!-- Vendor Info -->
+
+            <div class="vendor-info">
+
+                <div class="name-row">
+
+                    <h3>
+                        Luxe Hair Studio
+                    </h3>
+
+                    <span class="verified">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </span>
+
+                </div>
+
+                <div class="category-pill">
+                    Hair Salon
+                </div>
+
+            <div class="stats">
+
+                <div class="stat-pill">
+                    <i class="fa-solid fa-star"></i>
+                    4.9 (248)
+                </div>
+
+                <div class="stat-pill">
+                    <i class="fa-regular fa-eye"></i>
+                    3,421 Views
+                </div>
+
+            </div>
+
+            <a href="../Vendor Profile/vendor_profile.html"
+                class="view-btn">
+
+                View Profile
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+            </div>
+        </div>
+      
+            <!-- Card 2-Delivery -->
+
+        <div class="vendor-card" data-category="delivery">
+
+            <!-- Banner -->
+
+            <div class="banner">
+
+                <img src="assets/delivery_image.jpeg" alt="Delivery Banner">
+
+                    <div class="status">
+                        <span class="dot"></span>
+                            Open Now
+                    </div>
+
+                <button class="favorite-btn">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+
+            </div>
+
+            <!-- Profile Image -->
+
+            <div class="profile-image">
+                <img src="assets/delivery_image.jpeg" alt="Vendor Logo">
+            </div>
+
+            <!-- Vendor Info -->
+
+            <div class="vendor-info">
+
+                <div class="name-row">
+
+                    <h3>
+                        Quick Drop
+                    </h3>
+
+                    <span class="verified">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </span>
+
+                </div>
+
+                <div class="category-pill">
+                    Delivery Service
+                </div>
+
+            <div class="stats">
+
+                <div class="stat-pill">
+                    <i class="fa-solid fa-star"></i>
+                    4.8 (215)
+                </div>
+
+                <div class="stat-pill">
+                    <i class="fa-regular fa-eye"></i>
+                    2,738 Views
+                </div>
+
+            </div>
+
+            <a href="../Vendor Profile/vendor_profile.html"
+                class="view-btn">
+                    View Profile
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            </div>
+        </div>
+        
+            <!-- Card 3 - Food Card -->
+
+        <div class="vendor-card" data-category="food">
+
+            <!-- Banner -->
+
+            <div class="banner">
+
+                <img src="assets/food_image.jpeg" alt="Food Banner">
+
+                    <div class="status">
+                        <span class="dot"></span>
+                            Open Now
+                    </div>
+
+                <button class="favorite-btn">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+
+            </div>
+
+            <!-- Profile Image -->
+
+            <div class="profile-image">
+                <img src="assets/food_image.jpeg" alt="Vendor Logo">
+            </div>
+
+            <!-- Vendor Info -->
+
+            <div class="vendor-info">
+
+                <div class="name-row">
+
+                    <h3>
+                        Kwa Festo
+                    </h3>
+
+                    <span class="verified">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </span>
+
+                </div>
+
+                <div class="category-pill">
+                    Food Service
+                </div>
+
+            <div class="stats">
+
+                <div class="stat-pill">
+                    <i class="fa-solid fa-star"></i>
+                    5.2 (612)
+                </div>
+
+                <div class="stat-pill">
+                    <i class="fa-regular fa-eye"></i>
+                    4,729 Views
+                </div>
+
+            </div>
+
+            <a href="../Vendor Profile/vendor_profile.html"
+                class="view-btn">
+
+                View Profile
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+            </div>
+        </div>
+
+         <!-- Card 3 - Laundry Card -->
+
+        <div class="vendor-card" data-category="Laundry">
+
+            <!-- Banner -->
+
+            <div class="banner">
+
+                <img src="assets/laundry_image.jpeg" alt="Laundry Banner">
+
+                    <div class="status">
+                        <span class="dot"></span>
+                            Open Now
+                    </div>
+
+                <button class="favorite-btn">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+
+            </div>
+
+            <!-- Profile Image -->
+
+            <div class="profile-image">
+                <img src="assets/laundry_image.jpeg" alt="Vendor Logo">
+            </div>
+
+            <!-- Vendor Info -->
+
+            <div class="vendor-info">
+
+                <div class="name-row">
+
+                    <h3>
+                        Fresh Laundry
+                    </h3>
+
+                    <span class="verified">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </span>
+
+                </div>
+
+                <div class="category-pill">
+                    Laundry Service
+                </div>
+
+            <div class="stats">
+
+                <div class="stat-pill">
+                    <i class="fa-solid fa-star"></i>
+                    4.7 (186)
+                </div>
+
+                <div class="stat-pill">
+                    <i class="fa-regular fa-eye"></i>
+                    1,560 Views
+                </div>
+
+            </div>
+
+            <a href="../Vendor Profile/vendor_profile.html"
+                class="view-btn">
+
+                View Profile
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+            </div>
+        </div>
+
+           <!-- Card 3 - Nails Card -->
+
+        <div class="vendor-card" data-category="nails">
+
+            <!-- Banner -->
+
+            <div class="banner">
+
+                <img src="assets/nails_image.jpeg" alt="Nails Banner">
+
+                    <div class="status">
+                        <span class="dot"></span>
+                            Open Now
+                    </div>
+
+                <button class="favorite-btn">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+
+            </div>
+
+            <!-- Profile Image -->
+
+            <div class="profile-image">
+                <img src="assets/nails_image.jpeg" alt="Vendor Logo">
+            </div>
+
+            <!-- Vendor Info -->
+
+            <div class="vendor-info">
+
+                <div class="name-row">
+
+                    <h3>
+                        Baddies Beautiez
+                    </h3>
+
+                    <span class="verified">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </span>
+
+                </div>
+
+                <div class="category-pill">
+                    Nails Salon
+                </div>
+
+            <div class="stats">
+
+                <div class="stat-pill">
+                    <i class="fa-solid fa-star"></i>
+                    2.9 (187)
+                </div>
+
+                <div class="stat-pill">
+                    <i class="fa-regular fa-eye"></i>
+                    5,001 Views
+                </div>
+
+            </div>
+
+            <a href="../Vendor Profile/vendor_profile.html"
+                class="view-btn">
+
+                View Profile
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+            </div>
+        </div>
+
+           <!-- Card 3 - Tailor Card -->
+
+        <div class="vendor-card" data-category="Tailoring">
+
+            <!-- Banner -->
+
+            <div class="banner">
+
+                <img src="assets/tailor_image.jpg" alt="Tailoring Banner">
+
+                    <div class="status">
+                        <span class="dot"></span>
+                            Open Now
+                    </div>
+
+                <button class="favorite-btn">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+
+            </div>
+
+            <!-- Profile Image -->
+
+            <div class="profile-image">
+                <img src="assets/tailor_image.jpg" alt="Vendor Logo">
+            </div>
+
+            <!-- Vendor Info -->
+
+            <div class="vendor-info">
+
+                <div class="name-row">
+
+                    <h3>
+                        Luku Shop
+                    </h3>
+
+                    <span class="verified">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </span>
+
+                </div>
+
+                <div class="category-pill">
+                    Taioring 
+                </div>
+
+            <div class="stats">
+
+                <div class="stat-pill">
+                    <i class="fa-solid fa-star"></i>
+                    5.2 (612)
+                </div>
+
+                <div class="stat-pill">
+                    <i class="fa-regular fa-eye"></i>
+                    4,729 Views
+                </div>
+
+            </div>
+
+            <a href="../Vendor Profile/vendor_profile.html"
+                class="view-btn">
+
+                View Profile
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+            </div>
+        </div>
+
+</section>
+
+</main>
+
+</div>
+
+<script src="categories.js"></script>
+
+</body>
+
+</html>

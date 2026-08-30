@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Digital Marketplace</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="homepage.css">
+    <link rel="stylesheet" href="responsive.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+
+    <!--===SIDEBAR===-->
+    <aside class="sidebar">
+        <div class="logo">
+            <img src="logo.jpg" alt="Digital Marketplace Logo">
+        </div>
+
+        <nav>
+
+            <ul class="nav-links">
+                <li class="nav-item">
+                    <a href="homepage.html">
+                        <i class="fa-solid fa-house"></i>
+                        <span class="nav-tooltip">
+                            Home
+                        </span>
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="Categories/categories.html">
+                        <i class="fa-solid fa-table-cells-large"></i>
+                        <span class="nav-tooltip">
+                            Categories
+                        </span>
+                    </a>
+                </li>
+
+                <li class="nav-item profile-menu">
+                    <a href="#">
+                        <i class="fa-solid fa-user"></i>
+                        <span class="nav-tooltip">
+                            Profile
+                        </span>
+                    </a>
+
+                    <div class="dropdown">
+                        <a href="profile.html">
+                            <i class="fa-solid fa-user"></i>
+                            My Profile
+                        </a>
+
+                        <a href="favourites.html">
+                            <i class="fa-solid fa-heart"></i>
+                            My Favourites
+                        </a>
+
+                        <a href="recent.html">
+                            <i class="fa-solid fa-clock-rotate-left"></i>
+                            Recently Viewed
+                        </a>
+
+                        <a href="settings.html">
+                            <i class="fa-solid fa-gear"></i>
+                            Settings
+                        </a>
+
+                        <a href="logout.html">
+                            <i class="fa-solid fa-right-from-bracket"></i>
+                            Log Out
+                        </a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!--===MAIN CONTENT===-->
+
+    <main class="main-content">
+
+        <!-- Header -->
+
+        <header>
+            <div class="welcome">
+                <p>
+                    Good afternoon, Praise 👋
+                </p>
+
+                <h1>
+                    What service are you looking for?
+                </h1>
+            </div>
+
+            <div class="header-icons">
+                <div class="notification">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="badge">1</span>
+                </div>
+
+                <div class="profile">
+                    <img src="avatar.avif"
+                         alt="Profile">
+                </div>
+            </div>
+        </header>
+
+        <!-- Search -->
+
+        <section id="search" class="search-section">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search for salons, laundry, tutors..."
+                    aria-label="Search services">
+                <button type="button">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- Popular Services -->
+
+        <section id="services" class="services">
+            <div class="section-title">
+                <h2>
+                    Popular Services
+                </h2>
+
+                <a href="#">
+                    View All
+                </a>
+            </div>
+
+            <div class="service-grid">
+                <div class="card purple">
+                    <img src="hairdresser.gif" alt="Hair Service">
+                    <h3>Hair</h3>
+                    <p>(120)</p>
+                </div>
+
+                <div class="card blue">
+                    <img src="laundry.gif" alt="Laundry Service ">
+                    <h3>Laundry</h3>
+                    <p>1.6 km</p>
+                </div>
+
+                <div class="card orange">
+                    <img src="food.gif" alt="Food Service" >
+                    <h3>Food</h3>
+                    <p>(76)</p>
+                </div>
+
+                <div class="card cyan">
+                    <img src="tailor.gif" alt="Tailoring Service">
+                    <h3>Tailoring</h3>
+                    <p>Kitchen</p>
+                </div>
+
+                <div class="card pink">
+                    <img src="nails.gif" alt="Nail Service">
+                    <h3>Nails</h3>
+                    <p>(98)</p>
+                </div>
+
+                <div class="card green">
+                    <img src="delivery.gif" alt="Delivery Service">
+                    <h3>Delivery</h3>
+                    <p>1.5 km</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Providers -->
+
+        <section id="providers" class="providers">
+            <div class="section-title">
+                <h2>
+                    Nearby Providers
+                </h2>
+
+                <a href="#">
+                    View All
+                </a>
+            </div>
+
+            <div class="provider-grid">
+                <div class="provider-card">
+                    <img src="hairdresser.gif" alt="Hair Service">
+                    <div>
+                        <h3>Grace Salon</h3>
+                        <p>⭐ 4.8 (120)</p>
+                        <span>0.8 km</span>
+                    </div>
+                </div>
+
+                <div class="provider-card">
+                    <img src="laundry.gif" alt="Laundry Service ">
+                    <div>
+                        <h3>Fresh Laundry</h3>
+                        <p>⭐ 4.6 (98)</p>
+                        <span>1.2 km</span>
+                    </div>
+                </div>
+
+                <div class="provider-card">
+                    <img src="tailor.gif" alt="Tailoring Service">
+                    <div>
+                        <h3>Campus Tailors</h3>
+                        <p>⭐ 4.7 (76)</p>
+                        <span>1.5 km</span>
+                    </div>
+                </div>
+
+                <div class="provider-card">
+                    <img src="food.gif" alt="Food Service">
+                    <div>
+                        <h3>Mama's Kitchen</h3>
+                        <p>⭐ 4.9 (110)</p>
+                        <span>0.6 km</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</div>
+
+<script src="homepage.js"></script>
+</body>
+</html>

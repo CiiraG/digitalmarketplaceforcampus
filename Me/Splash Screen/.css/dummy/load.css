@@ -1,0 +1,61 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body
+{
+    overflow:hidden;
+    background:#050816;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+#splash
+{
+    position:relative;
+    width:100vw;
+    height:100vh;
+}
+
+/* ORBIT ROTATION */
+@keyframes orbitSpin 
+{
+    from 
+    {
+        transform: translateX(-50%) rotate(0deg);
+    }
+    to 
+    {
+        transform: translateX(-50%) rotate(360deg);
+    }
+}
+
+.orbit-spin
+{
+    animation: orbitSpin 3s linear infinite;
+}
+
+.service
+{
+    width:60px;
+    height:60px;
+    object-fit:contain;
+}
+
+@keyframes iconPulse
+{
+    0%,100%
+    {
+        transform:scale(1);
+    }
+
+    50%
+    {
+        transform:scale(1.15);
+    }
+}

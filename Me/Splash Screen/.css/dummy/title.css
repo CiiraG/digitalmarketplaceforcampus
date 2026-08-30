@@ -1,0 +1,29 @@
+#title{
+
+    position:absolute;
+
+    bottom:70px;
+
+    width:100%;
+
+    text-align:center;
+
+    color:white;
+
+    opacity:0;
+
+}
+
+#title h1{
+
+    font-size:45px;
+
+}
+
+#title p{
+
+    margin-top:12px;
+
+    color:#86dfff;
+
+}

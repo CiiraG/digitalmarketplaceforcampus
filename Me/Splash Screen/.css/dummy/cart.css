@@ -1,0 +1,189 @@
+<!--Handle-->
+.handle
+{
+    position:absolute;
+    width:42px;
+    height:4px;
+    background:white;
+    top:10px;
+    left:6px;
+    transform:rotate(-28deg);
+    border-radius:10px;
+}
+
+.handle::before
+{
+    content:"";
+    position:absolute;
+    width:18px;
+    height:4px;
+    background:white;
+    left:-12px;
+    top:-6px;
+    transform:rotate(-65deg);
+    border-radius:10px;
+}
+
+<!--Supports-->
+.support
+{
+    position:absolute;
+    width:4px;
+    height:28px;
+    background:white;
+    border-radius:10px;
+}
+
+.left
+{
+    left:35px;
+    top:60px;
+    transform:rotate(-15deg);
+}
+
+.right
+{
+    left:100px;
+    top:60px;
+    transform:rotate(15deg);
+}
+
+<!--Axle-->
+.axle
+{
+    position:absolute;
+    width:70px;
+    height:4px;
+    background:white;
+    left:35px;
+    top:88px;
+    border-radius:10px;
+}
+
+<!--Wheels-->
+.wheel
+{
+    position:absolute;
+    width:18px;
+    height:18px;
+    border:4px solid white;
+    border-radius:50%;
+    background:#050816;
+
+    animation:wheelBounce .8s ease-in-out infinite;
+}
+
+
+
+.wheel-left
+{
+    left:25px;
+    top:80px;
+}
+
+.wheel-right
+{
+    left:95px;
+    top:80px;
+}
+
+@keyframes wheelBounce
+{
+    0%,100%
+    {
+        transform:translateY(0);
+    }
+
+    50%
+    {
+        transform:translateY(-3px);
+    }
+}
+
+@keyframes flyToCart
+{
+    0%
+    {
+        transform:scale(1);
+        opacity:1;
+    }
+
+    100%
+    {
+        left:50%;
+        top:240px;
+        transform:translate(-50%,-50%) scale(.15);
+        opacity:0;
+    }
+}
+
+.into-cart
+{
+    animation:flyToCart .6s ease forwards;
+}
+
+@keyframes basketStretch
+{
+    0%
+    {
+        transform:scaleX(1);
+    }
+
+    50%
+    {
+        transform:scaleX(1.08);
+    }
+
+    100%
+    {
+        transform:scaleX(1);
+    }
+}
+
+.basket-load
+{
+    animation:basketStretch .45s ease;
+}
+
+@keyframes purplePulse
+{
+    0%
+    {
+        box-shadow:
+        0 0 20px rgba(255,0,180,.4);
+    }
+
+    50%
+    {
+        box-shadow:
+        0 0 60px rgba(255,0,255,.9),
+        0 0 120px rgba(180,0,255,.8);
+    }
+
+    100%
+    {
+        box-shadow:
+        0 0 20px rgba(255,0,180,.4);
+    }
+}
+
+.cart-pulse
+{
+    animation:purplePulse .8s ease;
+}
+
+@keyframes cartCollapse
+{
+    to
+    {
+        transform:
+        translateX(-50%)
+        scale(0);
+        opacity:0;
+    }
+}
+
+.cart-collapse
+{
+    animation:cartCollapse .6s ease forwards;
+}

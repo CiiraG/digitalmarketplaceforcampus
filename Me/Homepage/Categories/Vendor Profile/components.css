@@ -1,0 +1,405 @@
+/*=================================================
+                ROOT VARIABLES
+==================================================*/
+
+:root{
+
+    --bg:#05070d;
+
+    --card:#10131d;
+
+    --cyan:#00e5ff;
+
+    --purple:#b517ff;
+
+    --pink:#ff4fa3;
+
+    --text:#ffffff;
+
+    --text-light:#c9c9c9;
+
+    --border:rgba(255,255,255,.08);
+
+    --glass:rgba(255,255,255,.05);
+
+    --radius:20px;
+
+    --transition:.35s ease;
+
+}
+
+/*=================================================
+                    BUTTONS
+==================================================*/
+
+.btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    padding:14px 28px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-weight:600;
+
+    transition:var(--transition);
+
+}
+
+.btn-primary{
+
+    background:linear-gradient(
+        135deg,
+        var(--cyan),
+        var(--purple)
+    );
+
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+        0 0 18px rgba(0,229,255,.35),
+        0 0 30px rgba(181,23,255,.25);
+
+}
+
+.btn-outline{
+
+    background:transparent;
+
+    border:1px solid var(--cyan);
+
+}
+
+.btn-outline:hover{
+
+    background:var(--cyan);
+
+    color:#05070d;
+
+}
+
+/*=================================================
+                GLASS CARD
+==================================================*/
+
+.glass-card{
+
+    background:var(--glass);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid var(--border);
+
+    border-radius:var(--radius);
+
+    transition:var(--transition);
+
+}
+
+.glass-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+
+        0 0 20px rgba(0,229,255,.15),
+
+        0 0 35px rgba(181,23,255,.15);
+
+}
+
+/*=================================================
+                PILLS
+==================================================*/
+
+.pill{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:10px 18px;
+
+    border-radius:50px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.rating-pill i{
+
+    color:#FFD700;
+
+}
+
+.location-pill i{
+
+    color:var(--cyan);
+
+}
+
+.category-pill{
+
+    background:rgba(181,23,255,.15);
+
+    color:#ff7de4;
+
+    border:1px solid rgba(181,23,255,.35);
+
+}
+
+/*=================================================
+                STATUS
+==================================================*/
+
+.status{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+.status-dot{
+
+    width:10px;
+
+    height:10px;
+
+    border-radius:50%;
+
+}
+
+.online{
+
+    background:#2dff6a;
+
+    box-shadow:0 0 10px #2dff6a;
+
+}
+
+.offline{
+
+    background:#ff3b3b;
+
+    box-shadow:0 0 10px #ff3b3b;
+
+}
+
+/*=================================================
+                INPUTS
+==================================================*/
+
+.input-field{
+
+    width:100%;
+
+    padding:16px 20px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:16px;
+
+    color:white;
+
+    outline:none;
+
+    transition:var(--transition);
+
+}
+
+.input-field:focus{
+
+    border-color:var(--cyan);
+
+    box-shadow:0 0 16px rgba(0,229,255,.2);
+
+}
+
+/*=================================================
+                SECTION TITLE
+==================================================*/
+
+.section-title{
+
+    font-size:34px;
+
+    margin-bottom:30px;
+
+    color:var(--cyan);
+
+}
+
+/*=================================================
+                ICON BUTTON
+==================================================*/
+
+.icon-btn{
+
+    width:46px;
+
+    height:46px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    cursor:pointer;
+
+    transition:var(--transition);
+
+}
+
+.icon-btn:hover{
+
+    transform:scale(1.08);
+
+    color:var(--cyan);
+
+}
+
+/*=================================================
+                BADGES
+==================================================*/
+
+.badge{
+
+    display:inline-block;
+
+    padding:8px 16px;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.badge-purple{
+
+    background:rgba(181,23,255,.15);
+
+    color:#ff7de4;
+
+}
+
+.badge-cyan{
+
+    background:rgba(0,229,255,.15);
+
+    color:var(--cyan);
+
+}
+
+/*=================================================
+                DIVIDER
+==================================================*/
+
+.divider{
+
+    width:100%;
+
+    height:1px;
+
+    background:rgba(255,255,255,.08);
+
+    margin:30px 0;
+
+}
+
+/*=================================================
+                TOOLTIP
+==================================================*/
+
+.tooltip{
+
+    position:absolute;
+
+    padding:8px 14px;
+
+    border-radius:10px;
+
+    background:#10131d;
+
+    border:1px solid rgba(0,229,255,.2);
+
+    color:white;
+
+    font-size:13px;
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:.25s;
+
+}
+
+.has-tooltip:hover .tooltip{
+
+    opacity:1;
+
+}
+
+/*=================================================
+                SCROLLBAR
+==================================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#05070d;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:linear-gradient(
+
+        var(--purple),
+
+        var(--cyan)
+
+    );
+
+    border-radius:20px;
+
+}
